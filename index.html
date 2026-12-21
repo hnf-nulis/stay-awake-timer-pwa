@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#101a2b">
+    <meta name="description" content="Timer paralel dengan alarm dan layar tetap menyala.">
+    <title>Jaga Layar — Timer</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">◷</div>
+          <div>
+            <p class="eyebrow">JAGA LAYAR</p>
+            <h1>Timer</h1>
+          </div>
+        </div>
+        <div class="wake-status" id="wake-status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="wake-label">Layar siap dijaga</span>
+        </div>
+      </header>
+
+      <section class="intro">
+        <p class="eyebrow">TETAP FOKUS, TANPA LAYAR TERTUTUP</p>
+        <h2>Atur waktumu.</h2>
+        <p class="intro-copy">Pilih satu atau beberapa timer. Layar akan tetap menyala selama timer berjalan, jika browser mendukungnya.</p>
+      </section>
+
+      <section class="timer-grid" id="timer-grid" aria-label="Pilihan timer">
+        <button class="timer-card" type="button" data-minutes="5" aria-label="Mulai timer 5 menit">
+          <span class="timer-top"><span class="timer-index">01</span><span class="timer-state">SIAP</span></span>
+          <span class="timer-time">05:00</span>
+          <span class="timer-caption">5 menit</span>
+          <span class="progress-track"><span class="progress-fill"></span></span>
+        </button>
+        <button class="timer-card" type="button" data-minutes="7" aria-label="Mulai timer 7 menit">
+          <span class="timer-top"><span class="timer-index">02</span><span class="timer-state">SIAP</span></span>
+          <span class="timer-time">07:00</span>
+          <span class="timer-caption">7 menit</span>
+          <span class="progress-track"><span class="progress-fill"></span></span>
+        </button>
+        <button class="timer-card" type="button" data-minutes="10" aria-label="Mulai timer 10 menit">
+          <span class="timer-top"><span class="timer-index">03</span><span class="timer-state">SIAP</span></span>
+          <span class="timer-time">10:00</span>
+          <span class="timer-caption">10 menit</span>
+          <span class="progress-track"><span class="progress-fill"></span></span>
+        </button>
+        <button class="timer-card" type="button" data-minutes="15" aria-label="Mulai timer 15 menit">
+          <span class="timer-top"><span class="timer-index">04</span><span class="timer-state">SIAP</span></span>
+          <span class="timer-time">15:00</span>
+          <span class="timer-caption">15 menit</span>
+          <span class="progress-track"><span class="progress-fill"></span></span>
+        </button>
+        <button class="timer-card" type="button" data-minutes="20" aria-label="Mulai timer 20 menit">
+          <span class="timer-top"><span class="timer-index">05</span><span class="timer-state">SIAP</span></span>
+          <span class="timer-time">20:00</span>
+          <span class="timer-caption">20 menit</span>
+          <span class="progress-track"><span class="progress-fill"></span></span>
+        </button>
+        <button class="timer-card" type="button" data-minutes="30" aria-label="Mulai timer 30 menit">
+          <span class="timer-top"><span class="timer-index">06</span><span class="timer-state">SIAP</span></span>
+          <span class="timer-time">30:00</span>
+          <span class="timer-caption">30 menit</span>
+          <span class="progress-track"><span class="progress-fill"></span></span>
+        </button>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-icon" aria-hidden="true">↗</div>
+        <p><strong>Ketuk sekali</strong> untuk mulai atau berhenti. <strong>Ketuk 2×</strong> untuk reset. Alarm berhenti saat tombol timer yang sama diketuk.</p>
+      </footer>
+      <p class="compat-note" id="compat-note"></p>
+    </main>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
